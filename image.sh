@@ -94,6 +94,11 @@ app_catalog() {
     dirs=("data:/app/data:101000")
     envs=("TRUST_PROXY=false" "PUID=1000" "PGID=1000")
     required=("APP_URL" "ENCRYPTION_KEY") ;;
+  qdrant)
+    image=docker.io/qdrant/qdrant:latest port=6333 path=/healthz memory=1024
+    dirs=("storage:/qdrant/storage:100000" "snapshots:/qdrant/snapshots:100000")
+    envs=("QDRANT__TELEMETRY_DISABLED=true")
+    required=("QDRANT__SERVICE__API_KEY") ;;
   rustfs)
     image=docker.io/rustfs/rustfs:latest port=9001 path=/ memory=512
     dirs=("data:/data:100000")
@@ -134,7 +139,7 @@ app_catalog() {
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader prusaslicer stellarium couchdb pocket-id rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader prusaslicer stellarium couchdb pocket-id qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }

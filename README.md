@@ -353,6 +353,14 @@ Passkey login for every app on your server that speaks OpenID Connect, with user
 
 <br clear="all">
 
+<a id="qdrant"></a>
+<img src=".github/readme-icons/qdrant.png" width="84" align="left" alt="Qdrant">
+
+**[Qdrant](https://github.com/junkerderprovinz/unraid-apps/blob/main/qdrant/README.md)** · [Image](#4-run-the-image)<br>
+The vector database for RAG and semantic search, on the official image with storage and snapshots in appdata and a field for an API key.
+
+<br clear="all">
+
 <a id="rustfs"></a>
 <img src=".github/readme-icons/rustfs.png" width="84" align="left" alt="RustFS">
 

@@ -21,6 +21,7 @@
   "parleyport": ["script", "image"],
   "pocket-id": ["image"],
   "prusaslicer": ["image"],
+  "qdrant": ["image"],
   "rustdesk": ["image"],
   "rustfs": ["image"],
   "seafile": ["image"],
