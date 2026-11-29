@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/proxmox-apps/actions/workflows/style.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/proxmox-apps/style.yml?branch=main&label=Style&style=for-the-badge&logo=githubactions&logoColor=white" alt="Style" height="36"></a>&nbsp;
-  <a href="#6-apps"><img src="https://img.shields.io/badge/Apps-32-2496ED?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#6-apps"><img src="https://img.shields.io/badge/Apps-34-2496ED?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://www.proxmox.com/en/proxmox-virtual-environment"><img src="https://img.shields.io/badge/Proxmox%20VE-9.2-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE 9.2" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
 </p>
