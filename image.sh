@@ -84,6 +84,10 @@ app_catalog() {
     image=docker.io/junkerderprovinz/$1:latest port=3001 path=/ scheme=https memory=2048 disk=8
     dirs=("config:/config:100000" "storage:/storage:100000")
     envs=("PUID=1000" "PGID=1000" "UMASK=022") ;;
+  obsidian)
+    image=docker.io/junkerderprovinz/obsidian:latest port=3001 path=/ scheme=https memory=2048 disk=8
+    dirs=("config:/config:100000")
+    envs=("PUID=1000" "PGID=1000" "UMASK=022") ;;
   couchdb)
     image=docker.io/library/couchdb:latest port=5984 path=/_up memory=512
     dirs=("data:/opt/couchdb/data:105984" "local.d:/opt/couchdb/etc/local.d:105984")
@@ -139,7 +143,7 @@ app_catalog() {
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader prusaslicer stellarium couchdb pocket-id qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb pocket-id qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }

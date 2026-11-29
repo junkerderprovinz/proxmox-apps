@@ -16,6 +16,7 @@
   "krusader": ["image"],
   "matrix": ["image"],
   "n8n": ["image"],
+  "obsidian": ["image"],
   "opencloud": ["image"],
   "openhands": ["docker"],
   "parleyport": ["script", "image"],
