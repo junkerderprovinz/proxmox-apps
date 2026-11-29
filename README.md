@@ -401,6 +401,14 @@ The vector database for RAG and semantic search, on the official image with stor
 
 <br clear="all">
 
+<a id="redis"></a>
+<img src=".github/readme-icons/redis.png" width="84" align="left" alt="Redis">
+
+**[Redis](https://github.com/junkerderprovinz/unraid-apps/blob/main/redis/README.md)** · [Image](#4-run-the-image)<br>
+Redis 8 on the official image, with append-only persistence switched on and its data in appdata.
+
+<br clear="all">
+
 <a id="rustfs"></a>
 <img src=".github/readme-icons/rustfs.png" width="84" align="left" alt="RustFS">
 
