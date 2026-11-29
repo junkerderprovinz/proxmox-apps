@@ -21,6 +21,7 @@
   "openhands": ["docker"],
   "parleyport": ["script", "image"],
   "pocket-id": ["image"],
+  "postgresql": ["image"],
   "prusaslicer": ["image"],
   "qdrant": ["image"],
   "rustdesk": ["image"],

@@ -98,6 +98,11 @@ app_catalog() {
     dirs=("data:/app/data:101000")
     envs=("TRUST_PROXY=false" "PUID=1000" "PGID=1000")
     required=("APP_URL" "ENCRYPTION_KEY") ;;
+  postgresql)
+    image=docker.io/pgvector/pgvector:pg19 port=5432 scheme=tcp memory=1024
+    dirs=("data:/var/lib/postgresql:100999")
+    envs=("POSTGRES_USER=postgres")
+    required=("POSTGRES_PASSWORD") ;;
   qdrant)
     image=docker.io/qdrant/qdrant:latest port=6333 path=/healthz memory=1024
     dirs=("storage:/qdrant/storage:100000" "snapshots:/qdrant/snapshots:100000")
@@ -143,7 +148,7 @@ app_catalog() {
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb pocket-id qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }
@@ -191,11 +196,14 @@ create_ct() {
   write_env "$id"
 }
 
-wait_http() {
+wait_ready() {
   local ip code i
   for i in $(seq 1 60); do
     ip=$(lxc-info -n "$1" -iH 2>/dev/null | grep -v : | head -1)
-    if [ -n "$ip" ]; then
+    if [ -n "$ip" ] && [ "$scheme" = tcp ]; then
+      # A database speaks no HTTP, so an open port is the sign it is ready.
+      timeout 3 bash -c "</dev/tcp/$ip/$port" 2>/dev/null && { echo "$ip"; return 0; }
+    elif [ -n "$ip" ]; then
       code=$(curl -sk -o /dev/null -m 5 -w '%{http_code}' "$scheme://$ip:$port$path" || true)
       case "$code" in 2* | 3* | 401 | 403) echo "$ip"; return 0 ;; esac
     fi
@@ -227,7 +235,7 @@ install_app() {
   echo "$id" >"$base/.ctid"
   pct start "$id"
   local ip
-  ip=$(wait_http "$id") || die "container $id started, but $app does not answer; see: pct console $id"
+  ip=$(wait_ready "$id") || die "container $id started, but $app does not answer; see: pct console $id"
   say "$app runs in container $id: $scheme://$ip:$port"
 }
 
@@ -243,7 +251,7 @@ update_app() {
   pct shutdown "$old" --timeout 60 >/dev/null 2>&1 || pct stop "$old"
   create_ct "$new" "$net"
   pct start "$new"
-  if ip=$(wait_http "$new"); then
+  if ip=$(wait_ready "$new"); then
     pct destroy "$old" --purge >/dev/null
     echo "$new" >"$base/.ctid"
     say "$app runs in container $new: $scheme://$ip:$port"

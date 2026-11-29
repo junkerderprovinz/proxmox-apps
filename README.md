@@ -361,6 +361,14 @@ Passkey login for every app on your server that speaks OpenID Connect, with user
 
 <br clear="all">
 
+<a id="postgresql"></a>
+<img src=".github/readme-icons/postgresql.png" width="84" align="left" alt="PostgreSQL">
+
+**[PostgreSQL](https://github.com/junkerderprovinz/unraid-apps/blob/main/postgresql/README.md)** · [Image](#4-run-the-image)<br>
+PostgreSQL 19 with pgvector on the official image, with the data folder mapped the way PostgreSQL 18 and later expect it and the major version pinned.
+
+<br clear="all">
+
 <a id="qdrant"></a>
 <img src=".github/readme-icons/qdrant.png" width="84" align="left" alt="Qdrant">
 
