@@ -93,6 +93,14 @@ app_catalog() {
     dirs=("data:/opt/couchdb/data:105984" "local.d:/opt/couchdb/etc/local.d:105984")
     envs=("COUCHDB_USER=admin")
     required=("COUCHDB_PASSWORD") ;;
+  milvus)
+    image=docker.io/milvusdb/milvus:v3.0.7 port=9091 path=/healthz memory=2048 disk=8
+    dirs=("data:/var/lib/milvus:100999")
+    envs=("COMMON_SECURITY_AUTHORIZATIONENABLED=true" "ETCD_USE_EMBED=true" "ETCD_DATA_DIR=/var/lib/milvus/etcd" "COMMON_STORAGETYPE=local" "DEPLOY_MODE=STANDALONE")
+    required=("COMMON_SECURITY_DEFAULTROOTPASSWORD")
+    # The image has no start command of its own. Without the Unraid template's shell
+    # wrapper, the embedded etcd runs on Milvus's defaults.
+    command="milvus run standalone" ;;
   pocket-id)
     image=docker.io/pocketid/pocket-id:v2 port=1411 path=/ memory=512
     dirs=("data:/app/data:101000")
@@ -153,7 +161,7 @@ app_catalog() {
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb milvus pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }

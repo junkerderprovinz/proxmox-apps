@@ -15,6 +15,7 @@
   "knightloader": ["script", "image"],
   "krusader": ["image"],
   "matrix": ["image"],
+  "milvus": ["image"],
   "n8n": ["image"],
   "obsidian": ["image"],
   "opencloud": ["image"],

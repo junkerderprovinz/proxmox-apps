@@ -337,6 +337,14 @@ The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x im
 
 <br clear="all">
 
+<a id="milvus"></a>
+<img src=".github/readme-icons/milvus.png" width="84" align="left" alt="Milvus">
+
+**[Milvus](https://github.com/junkerderprovinz/unraid-apps/blob/main/milvus/README.md)** · [Image](#4-run-the-image)<br>
+The vector database for large collections, run as one container with embedded etcd and local storage, with sign-in on and everything in appdata.
+
+<br clear="all">
+
 <a id="n8n"></a>
 <img src=".github/readme-icons/n8n.png" width="84" align="left" alt="n8n">
 
