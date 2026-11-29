@@ -3,6 +3,7 @@
   "bombvault": ["docker"],
   "cannoncommander": ["script", "image"],
   "castleparcel": ["script", "image"],
+  "chroma": ["image"],
   "claper": ["image"],
   "couchdb": ["image"],
   "euro-office": ["image"],

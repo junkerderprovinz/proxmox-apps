@@ -321,6 +321,14 @@ The Stellarium planetarium in your browser on a fast Selkies web desktop: pan th
 
 *Thin templates over a third-party upstream image (no custom build). Full docs in each app's folder below.*
 
+<a id="chroma"></a>
+<img src=".github/readme-icons/chroma.png" width="84" align="left" alt="Chroma">
+
+**[Chroma](https://github.com/junkerderprovinz/unraid-apps/blob/main/chroma/README.md)** · [Image](#4-run-the-image)<br>
+The embedding database many RAG tutorials start with, on the official image with /data, the folder the current server writes to, in appdata.
+
+<br clear="all">
+
 <a id="claper"></a>
 <img src=".github/readme-icons/claper.png" width="84" align="left" alt="Claper">
 
