@@ -97,6 +97,11 @@ app_catalog() {
     dirs=("data:/opt/couchdb/data:105984" "local.d:/opt/couchdb/etc/local.d:105984")
     envs=("COUCHDB_USER=admin")
     required=("COUCHDB_PASSWORD") ;;
+  mariadb)
+    image=docker.io/library/mariadb:lts port=3306 scheme=tcp memory=1024
+    dirs=("data:/var/lib/mysql:100999")
+    envs=("MARIADB_AUTO_UPGRADE=1")
+    required=("MARIADB_ROOT_PASSWORD") ;;
   milvus)
     image=docker.io/milvusdb/milvus:v3.0.7 port=9091 path=/healthz memory=2048 disk=8
     dirs=("data:/var/lib/milvus:100999")
@@ -165,7 +170,7 @@ app_catalog() {
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium chroma couchdb milvus pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium chroma couchdb mariadb milvus pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }

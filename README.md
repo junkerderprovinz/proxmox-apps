@@ -345,6 +345,14 @@ The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x im
 
 <br clear="all">
 
+<a id="mariadb"></a>
+<img src=".github/readme-icons/mariadb.png" width="84" align="left" alt="MariaDB">
+
+**[MariaDB](https://github.com/junkerderprovinz/unraid-apps/blob/main/mariadb/README.md)** · [Image](#4-run-the-image)<br>
+The MySQL-compatible database on the official image's lts tag, with automatic upgrades of the system tables and a health check.
+
+<br clear="all">
+
 <a id="milvus"></a>
 <img src=".github/readme-icons/milvus.png" width="84" align="left" alt="Milvus">
 

@@ -15,6 +15,7 @@
   "juicefs": ["image"],
   "knightloader": ["script", "image"],
   "krusader": ["image"],
+  "mariadb": ["image"],
   "matrix": ["image"],
   "milvus": ["image"],
   "n8n": ["image"],
