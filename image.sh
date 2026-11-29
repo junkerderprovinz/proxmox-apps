@@ -132,6 +132,11 @@ app_catalog() {
     dirs=("data:/data:100000" "config:/config:100000")
     envs=("VGW_BACKEND=posix" "VGW_BACKEND_ARG=/data" "VGW_PORT=:7070" "VGW_WEBUI_PORT=:7071" "VGW_ADMIN_PORT=:7080" "VGW_WEBUI_NO_TLS=true" "VGW_IAM_DIR=/config" "VGW_REGION=us-east-1" "VGW_HEALTH=/_health")
     required=("ROOT_ACCESS_KEY" "ROOT_SECRET_KEY") ;;
+  weaviate)
+    image=docker.io/semitechnologies/weaviate:latest port=8080 path=/v1/.well-known/ready memory=1024
+    dirs=("data:/var/lib/weaviate:100000")
+    envs=("AUTHENTICATION_APIKEY_USERS=admin" "AUTHENTICATION_APIKEY_ENABLED=true" "AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=false" "PERSISTENCE_DATA_PATH=/var/lib/weaviate" "CLUSTER_HOSTNAME=node1" "DEFAULT_VECTORIZER_MODULE=none" "ENABLE_MODULES=text2vec-ollama,generative-ollama" "ENABLE_API_BASED_MODULES=true" "DISABLE_TELEMETRY=true")
+    required=("AUTHENTICATION_APIKEY_ALLOWED_KEYS") ;;
   claper)
     image=ghcr.io/claperco/claper:latest port=4000 path=/ memory=1024
     dirs=("uploads:/app/uploads:100000")
@@ -148,7 +153,7 @@ app_catalog() {
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium couchdb pocket-id postgresql qdrant rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }

@@ -416,6 +416,14 @@ The official Standard Notes web client, self-hosted next to your own sync server
 An S3 API in front of a share you already have: top-level folders become buckets, and every file stays readable over SMB and NFS at the same time.
 
 <br clear="all">
+
+<a id="weaviate"></a>
+<img src=".github/readme-icons/weaviate.png" width="84" align="left" alt="Weaviate">
+
+**[Weaviate](https://github.com/junkerderprovinz/unraid-apps/blob/main/weaviate/README.md)** · [Image](#4-run-the-image)<br>
+The vector database for semantic and hybrid search, on the official image with a required API key, its data in appdata and the Ollama modules for embeddings.
+
+<br clear="all">
 <!-- apps:end -->
 
 <br>

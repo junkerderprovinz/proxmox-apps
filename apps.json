@@ -33,5 +33,6 @@
   "standardnotes-webui": ["image"],
   "stellarium": ["image"],
   "trickwork": ["script", "image"],
-  "versitygw": ["image"]
+  "versitygw": ["image"],
+  "weaviate": ["image"]
 }
