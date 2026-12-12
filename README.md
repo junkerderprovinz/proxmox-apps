@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/proxmox-apps/actions/workflows/style.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/proxmox-apps/style.yml?branch=main&label=Style&style=for-the-badge&logo=githubactions&logoColor=white" alt="Style" height="36"></a>&nbsp;
-  <a href="#6-apps"><img src="https://img.shields.io/badge/Apps-40-2496ED?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#6-apps"><img src="https://img.shields.io/badge/Apps-41-2496ED?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://www.proxmox.com/en/proxmox-virtual-environment"><img src="https://img.shields.io/badge/Proxmox%20VE-9.2-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE 9.2" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
 </p>
@@ -374,6 +374,14 @@ Workflow automation connecting 400+ apps and APIs, on PostgreSQL by default, wit
 
 **[OpenHands](https://github.com/junkerderprovinz/unraid-apps/blob/main/openhands/README.md)** · [Docker](#5-run-it-with-docker)<br>
 Open-source AI software-development agent, pre-wired for a local Ollama model, so it reads, writes and runs code with no cloud account.
+
+<br clear="all">
+
+<a id="paperclip"></a>
+<img src=".github/readme-icons/paperclip.png" width="84" align="left" alt="Paperclip">
+
+**[Paperclip](https://github.com/junkerderprovinz/unraid-apps/blob/main/paperclip/README.md)** · [Image](#4-run-the-image)<br>
+Runs AI agents such as Claude Code and Codex like a small company, with tickets, budgets, an org chart and a log of every run.
 
 <br clear="all">
 

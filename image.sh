@@ -171,11 +171,16 @@ app_catalog() {
     dirs=("data:/home/node/.n8n:101000")
     envs=("DB_TYPE=postgresdb" "DB_POSTGRESDB_PORT=5432" "DB_POSTGRESDB_DATABASE=n8n" "DB_POSTGRESDB_USER=n8n" "N8N_SECURE_COOKIE=false" "N8N_RUNNERS_ENABLED=true" "N8N_DIAGNOSTICS_ENABLED=false")
     required=("DB_POSTGRESDB_HOST" "DB_POSTGRESDB_PASSWORD" "N8N_HOST" "WEBHOOK_URL") ;;
+  paperclip)
+    image=ghcr.io/paperclipai/paperclip:latest port=3100 path=/api/health memory=4096 disk=32
+    dirs=("data:/paperclip:101000")
+    envs=("PAPERCLIP_DEPLOYMENT_EXPOSURE=private" "PAPERCLIP_DEPLOYMENT_MODE=authenticated" "PAPERCLIP_TELEMETRY_DISABLED=1")
+    required=("PAPERCLIP_PUBLIC_URL" "BETTER_AUTH_SECRET" "PAPERCLIP_TOOL_ACTION_SIGNING_SECRET") ;;
   *) return 1 ;;
   esac
 }
 
-APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium chroma couchdb mariadb milvus pocket-id postgresql qdrant redis rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper"
+APPS="arrowloop castleparcel parleyport trickwork knightloader cannoncommander excalidraw garage juicefs rustdesk securo opencloud seafile matrix euro-office filebot handbrake jdownloader krusader obsidian prusaslicer stellarium chroma couchdb mariadb milvus pocket-id postgresql qdrant redis rustfs seaweedfs silo standardnotes-webui versitygw n8n weaviate claper paperclip"
 
 die() { echo "error: $*" >&2; exit 1; }
 say() { echo "-> $*"; }

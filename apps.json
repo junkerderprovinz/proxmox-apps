@@ -22,6 +22,7 @@
   "obsidian": ["image"],
   "opencloud": ["image"],
   "openhands": ["docker"],
+  "paperclip": ["image"],
   "parleyport": ["script", "image"],
   "pocket-id": ["image"],
   "postgresql": ["image"],
