@@ -111,9 +111,9 @@ app_catalog() {
     # wrapper, the embedded etcd runs on Milvus's defaults.
     command="milvus run standalone" ;;
   pocket-id)
-    image=docker.io/pocketid/pocket-id:v2 port=1411 path=/ memory=512
-    dirs=("data:/app/data:101000")
-    envs=("TRUST_PROXY=false" "PUID=1000" "PGID=1000")
+    image=docker.io/pocketid/pocket-id:latest port=1411 path=/ memory=512
+    dirs=("data:/app/data:165532" "cache:/app/cache:165532")
+    envs=("TRUST_PROXY=false")
     required=("APP_URL" "ENCRYPTION_KEY") ;;
   postgresql)
     image=docker.io/pgvector/pgvector:pg19 port=5432 scheme=tcp memory=1024
