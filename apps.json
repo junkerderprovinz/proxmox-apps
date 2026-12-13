@@ -11,6 +11,7 @@
   "filebot": ["image"],
   "garage": ["image"],
   "handbrake": ["image"],
+  "happier": ["image"],
   "jdownloader": ["image"],
   "juicefs": ["image"],
   "knightloader": ["script", "image"],

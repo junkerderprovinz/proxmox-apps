@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/proxmox-apps/actions/workflows/style.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/proxmox-apps/style.yml?branch=main&label=Style&style=for-the-badge&logo=githubactions&logoColor=white" alt="Style" height="36"></a>&nbsp;
-  <a href="#6-apps"><img src="https://img.shields.io/badge/Apps-41-2496ED?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#6-apps"><img src="https://img.shields.io/badge/Apps-42-2496ED?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://www.proxmox.com/en/proxmox-virtual-environment"><img src="https://img.shields.io/badge/Proxmox%20VE-9.2-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE 9.2" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
 </p>
@@ -342,6 +342,14 @@ Open-source, self-hosted Mentimeter/Slido alternative: live polls, Q&amp;A and q
 
 **[CouchDB](https://github.com/junkerderprovinz/unraid-apps/blob/main/couchdb/README.md)** · [Image](#4-run-the-image)<br>
 The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x image with data, config and CORS mapped so they survive a recreate or update.
+
+<br clear="all">
+
+<a id="happier"></a>
+<img src=".github/readme-icons/happier.png" width="84" align="left" alt="Happier">
+
+**[Happier](https://github.com/junkerderprovinz/unraid-apps/blob/main/happier/README.md)** · [Image](#4-run-the-image)<br>
+Your own relay for Happier, which lets you follow and steer Claude Code, Codex and other coding agents from your phone, end-to-end encrypted.
 
 <br clear="all">
 
