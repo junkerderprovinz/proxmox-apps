@@ -179,7 +179,7 @@ app_catalog() {
   happier)
     image=docker.io/happierdev/relay-server:stable port=3005 path=/v1/version memory=512
     dirs=("data:/data:101000")
-    envs=("AUTH_ANONYMOUS_SIGNUP_ENABLED=true" "HAPPIER_INSTANCE_PING=0")
+    envs=("AUTH_ANONYMOUS_SIGNUP_ENABLED=true" "HAPPIER_INSTANCE_PING=0" "METRICS_ENABLED=false")
     required=("HAPPIER_PUBLIC_SERVER_URL" "HAPPIER_WEBAPP_URL") ;;
   *) return 1 ;;
   esac
