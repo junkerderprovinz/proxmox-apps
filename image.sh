@@ -181,6 +181,11 @@ app_catalog() {
     dirs=("data:/data:101000")
     envs=("AUTH_ANONYMOUS_SIGNUP_ENABLED=true" "HAPPIER_INSTANCE_PING=0" "METRICS_ENABLED=false")
     required=("HAPPIER_PUBLIC_SERVER_URL" "HAPPIER_WEBAPP_URL") ;;
+  desktop-goose-unleashed)
+    image=docker.io/junkerderprovinz/desktop-goose-unleashed:latest port=5173 path=/ memory=2048 disk=6
+    dirs=("config:/config:100000")
+    envs=("PUID=1000" "PGID=1000" "UMASK=022")
+    required=("GOOSE_PASSWORD") ;;
   *) return 1 ;;
   esac
 }

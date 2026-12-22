@@ -159,6 +159,14 @@ The big-file transfer site you know, on your own server and sealed: encrypted in
 
 <br clear="all">
 
+<a id="desktop-goose-unleashed"></a>
+<img src=".github/readme-icons/desktop-goose-unleashed.png" width="84" align="left" alt="Desktop Goose Unleashed">
+
+**[Desktop Goose Unleashed](https://github.com/junkerderprovinz/desktop-goose-unleashed#readme)** · [Image](#4-run-the-image)<br>
+A very naughty goose and a very useful helper. She steals your mouse pointer, then gets your tasks done with the AI agent of your choice. Also available as a ghost.
+
+<br clear="all">
+
 <a id="knightloader"></a>
 <img src=".github/readme-icons/knightloader.png" width="84" align="left" alt="KnightLoader">
 
